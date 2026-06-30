@@ -27,6 +27,7 @@ nav{
     display:flex;
     justify-content:space-between;
     align-items:center;
+    z-index: 1000;
 }
 
 .logo{
@@ -185,12 +186,14 @@ section h2{
     padding:25px;
     background:#e8e0d5;
     border-radius:10px;
-    transition:0.3s;
+    transition:0.1s;
     box-shadow:0 3px 10px rgba(0,0,0,0.06);
+    z-index: -100;
 }
 
 .card:hover{
-    transform:translateX(-8px);
+    transform:translateY(-8px);
+    transform: scale(1.5);
 }
 
 .card a{
